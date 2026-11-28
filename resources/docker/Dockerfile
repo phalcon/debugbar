@@ -62,7 +62,7 @@ WORKDIR /srv
 USER ${USER}
 
 # No code/vendor baked in: the compose bind mount provides /srv and `composer install`
-# runs there. For the v6 variant, also run `composer require --dev "phalcon/phalcon:^6@dev"`.
+# runs there.
 
 # Keepalive so `docker compose up -d` holds the container open for `exec`.
 CMD ["sleep", "infinity"]
