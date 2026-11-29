@@ -2,6 +2,20 @@
 
 All notable changes to `phalcon/debugbar` are documented here. The format is based on [Keep a Changelog][keep_a_changelog] and this project adheres to [Semantic Versioning][semantic_versioning].
 
+## [1.0.1](https://github.com/phalcon/debugbar/releases/tag/v1.0.1) (2026-11-28)
+
+### Added
+
+### Changed
+
+- The development requirement for `phalcon/phalcon` is now `^6.0` (the stable v6.0.0 release), and the minimum stability is now `stable`
+
+### Fixed
+
+### Removed
+
+- The note in the Dockerfile to run `composer require` for the v6 variant. `composer install` installs `phalcon/phalcon` for both variants
+
 ## [1.0.0](https://github.com/phalcon/debugbar/releases/tag/v1.0.0) (2026-11-14)
 
 ### Added
