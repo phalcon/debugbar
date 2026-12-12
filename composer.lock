@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2b1b4dfcdef7eff47c68ab91bdc8bd48",
+    "content-hash": "a7363d739fb64fef7cbe759383b05de2",
     "packages": [
         {
             "name": "matthiasmullie/minify",
@@ -6042,9 +6042,12 @@
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=8.1",
+        "php": ">=8.1 <9.0",
         "ext-mbstring": "*"
     },
     "platform-dev": {},
+    "platform-overrides": {
+        "php": "8.1.99"
+    },
     "plugin-api-version": "2.11.0"
 }
